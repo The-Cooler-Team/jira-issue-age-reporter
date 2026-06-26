@@ -1,0 +1,21 @@
+modules:
+  jira:issuePanel:
+    - key: age-reporter-hello-world-issue-panel
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: age-reporter
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/afffb763-4e47-4a35-94e0-eb48e4c0c9bf
