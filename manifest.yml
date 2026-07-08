@@ -2,14 +2,9 @@ modules:
   jira:issuePanel:
     - key: age-reporter-hello-world-issue-panel
       resource: main
-      resolver:
-        function: resolver
       render: native
-      title: age-reporter
+      title: Issue Age
       icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
-  function:
-    - key: resolver
-      handler: index.handler
 resources:
   - key: main
     path: src/frontend/index.jsx
