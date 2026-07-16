@@ -5,6 +5,12 @@ modules:
       render: native
       title: Issue Age
       icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+  jira:issueContext:
+    - key: age-reporter-issue-context
+      resource: main
+      render: native
+      label: Issue Age
+      title: Issue Age
 resources:
   - key: main
     path: src/frontend/index.jsx
