@@ -24,8 +24,8 @@ export const calculateAge = (createdDateString) => {
 /**
  * Picks a Lozenge appearance based on how old the issue is.
  * - 0–6 days:   "new" (blue/purple — freshly created)
- * - 7–29 days:  "inprogress" (blue — moderate age)
- * - 30+ days:   "removed" (red — getting stale)
+ * - 7–27 days:  "inprogress" (blue — moderate age)
+ * - 28+ days:   "removed" (red — getting stale)
  *
  * @param {number} days - Number of whole days since the issue was created
  * @returns {string} - A valid Lozenge appearance value
@@ -33,6 +33,6 @@ export const calculateAge = (createdDateString) => {
 
 export const getAgeAppearance = (days) => {
   if (days < 7) return 'new';
-  if (days < 30) return 'inprogress';
+  if (days < 28) return 'inprogress';
   return 'removed';
 };

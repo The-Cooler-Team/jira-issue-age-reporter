@@ -18,6 +18,8 @@ export const App = () => {
         // Fetch only the "created" field from the Jira REST API.
         // Using requestJira on the frontend is simpler than routing through a resolver
         // and automatically handles authentication via the user's session.
+        // created returns an ISO 8601 timestamp
+        // Ex: "created": "2021-01-17T12:34:00.000+0000"
         const response = await requestJira(`/rest/api/3/issue/${issueKey}?fields=created`);
         const data = await response.json();
 
@@ -61,7 +63,7 @@ export const App = () => {
       {/* <Heading as="h5">Issue Age</Heading> */}
 
       <Inline space="space.100" alignBlock="center">
-        <Lozenge appearance={getAgeAppearance(age.days)}>
+        <Lozenge appearance={getAgeAppearance(age.days)} isBold={true} maxWidth={200}>
           {age.days} days {age.hours} hours
         </Lozenge>
       </Inline>
