@@ -60,15 +60,11 @@ export const App = () => {
 
   return (
     <Stack space="space.100">
-      {/* <Heading as="h5">Issue Age</Heading> */}
-
       <Inline space="space.100" alignBlock="center">
         <Lozenge appearance={getAgeAppearance(age.days)} isBold={true} maxWidth={200}>
           {age.days} days {age.hours} hours
         </Lozenge>
       </Inline>
-
-      <Text>Created: {formattedDate}</Text>
     </Stack>
   );
 };
