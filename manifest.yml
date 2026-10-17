@@ -3,7 +3,7 @@ modules:
     - key: age-reporter-hello-world-issue-panel
       resource: main
       render: native
-      title: Issue Age
+      title: Issue Aging
       icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
   jira:issueContext:
     - key: age-reporter-issue-context
